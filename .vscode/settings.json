@@ -1,0 +1,7 @@
+{
+    "idf.portWin": "COM15",
+    "idf.flashType": "UART",
+    "files.associations": {
+        "sc16is752_espidf.h": "c"
+    }
+}
